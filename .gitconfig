@@ -71,8 +71,8 @@
 #	allowed = AKIAIOSFODNN7EXAMPLE
 #	allowed = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 
-[init]
-	templateDir = /Users/raphink/.git-templates/git-secrets
+#[init]
+	#templateDir = /Users/raphink/.git-templates/git-secrets
 [format]
 	signoff = true
 [filter "lfs"]
@@ -82,9 +82,9 @@
 	clean = git-lfs clean -- %f
 [credential "https://github.com"]
 	helper = 
-	helper = !/usr/bin/gh auth git-credential
+	helper = !/opt/homebrew/bin/gh auth git-credential
 [credential "https://gist.github.com"]
 	helper = 
-	helper = !/usr/bin/gh auth git-credential
+	helper = !/opt/homebrew/bin/gh auth git-credential
 [diff "image"]
 	command = /Users/raphink/src/github.com/ewanmellor/git-diff-image/git_diff_image
