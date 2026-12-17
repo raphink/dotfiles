@@ -88,3 +88,9 @@
 	helper = !/opt/homebrew/bin/gh auth git-credential
 [diff "image"]
 	command = /Users/raphink/src/github.com/ewanmellor/git-diff-image/git_diff_image
+
+[credential "https://github.com"]
+  helper = !/usr/bin/gh auth git-credential
+
+[credential "https://gist.github.com"]
+  helper = !/usr/bin/gh auth git-credential
